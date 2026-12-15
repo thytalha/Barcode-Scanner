@@ -1,0 +1,20 @@
+# The project's own headers are C++ headers.
+*.h linguist-language=C++
+*.h linguist-detectable=true
+
+# stb_image.h is a third-party single-header library, not project code.
+src/common/stb_image.h linguist-vendored=true
+src/common/stb_image.h linguist-detectable=false
+
+# Makefile.gui is a Makefile, but GitHub does not recognise that filename.
+Makefile.gui linguist-language=Makefile
+Makefile.gui linguist-detectable=true
+
+# Include documentation and config languages in the language bar.
+*.md linguist-detectable=true
+*.md linguist-documentation=false
+*.json linguist-detectable=true
+
+# CMake and Batchfile already count, keep them explicit.
+CMakeLists.txt linguist-detectable=true
+*.bat linguist-detectable=true
